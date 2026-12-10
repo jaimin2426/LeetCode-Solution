@@ -4,14 +4,11 @@ class Solution {
         int curr = 0;
 
         HashMap<Integer, Integer> m = new HashMap<>();
-
+        m.put(0,1);
         for(int num : nums){
             curr += num;
 
-            if(curr == goal){
-                to++;
-            }
-
+            
             if(m.containsKey(curr - goal)){
                 to += m.get(curr-goal);
             }
